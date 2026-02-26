@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --name "ExpenseMerger" --icon="merge_pdfs.ico" --add-data "merge_pdfs.ico;." "merge_pdfs.py"
