@@ -10,6 +10,7 @@ v2.1 - Added version constant and dynamic credit string concatenation.
        Fixed header hebrew file names
 v2.2 - Added dynamic page numbering at the footer with RTL support and 
        adjusted image/PDF scaling to prevent overlap.
+v2.3 - Migrate to venv.
 """
 
 import os
