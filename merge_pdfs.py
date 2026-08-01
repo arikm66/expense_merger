@@ -27,7 +27,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from bidi.algorithm import get_display
 
 # Version
-MERGER_VER = "v2.2" # Current revision
+MERGER_VER = "v2.3" # Current revision
 CREDIT = "Created by Enrique"
 CREDIT_TEXT = f"{MERGER_VER} - {CREDIT}"
 
